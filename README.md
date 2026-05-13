@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Software+Developer;Computer+Science+Student;Backend+Engineer;Python+%7C+Automation+%7C+AI;Building+Ideas+Into+Reality" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Computer+Science+Student;Backend+Developer;Python+%7C+Automation;" alt="Typing SVG" />
 
 <br><br>
 
@@ -72,9 +72,9 @@ Currently focused on evolving as a developer by building practical projects, stu
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=guifCampos&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=FFFFFF" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guifCampos&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=FFFFFF" />
 
 </div>
 
@@ -84,7 +84,7 @@ Currently focused on evolving as a developer by building practical projects, stu
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=guifCampos&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF" />
 
 </div>
 
@@ -142,7 +142,7 @@ Data Structures & Algorithms
 
 <div align="center">
 
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/guilherme-campos-27743b2ba/">
+<a href="https://linkedin.com/in/guilherme-campos-27743b2ba/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
@@ -150,7 +150,7 @@ Data Structures & Algorithms
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/https://github.com/guifCampos">
+<a href="https://github.com/guifCampos">
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
