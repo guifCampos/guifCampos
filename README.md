@@ -6,31 +6,15 @@
 
 <br><br>
 
-<img src="https://img.shields.io/github/followers/SEU_USUARIO?style=for-the-badge&color=00bfff&labelColor=0D1117" />
-<img src="https://img.shields.io/github/stars/SEU_USUARIO?style=for-the-badge&color=00bfff&labelColor=0D1117" />
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=00bfff" />
+<img src="https://img.shields.io/github/followers/https://github.com/guifCamposstyle=for-the-badge&color=00bfff&labelColor=0D1117" />
+<img src="https://img.shields.io/github/stars/https://github.com/guifCamposstyle=for-the-badge&color=00bfff&labelColor=0D1117" />
+<img src="https://komarev.com/ghpvc/?username=https://github.com/guifCampos&style=for-the-badge&color=00bfff" />
 
 </div>
 
 ---
 
 # 🚀 About Me
-
-```yaml
-name: "Seu Nome"
-role: "Software Developer"
-education: "Computer Science Student"
-location: "Brazil"
-focus:
-  - Backend Development
-  - Software Engineering
-  - Automation Systems
-currently_learning:
-  - Cloud Computing
-  - Scalable Architectures
-  - DevOps
-  - Machine Learning
-```
 
 <div align="justify">
 
@@ -158,20 +142,16 @@ Data Structures & Algorithms
 
 <div align="center">
 
-<a href="https://linkedin.com/in/SEU_LINK">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/guilherme-campos-27743b2ba/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:seuemail@gmail.com">
+<a href="mailto:contact.guifercam@gmail.com.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/SEU_USUARIO">
+<a href="https://github.com/https://github.com/guifCampos">
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://portfolio.com">
-<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
