@@ -6,9 +6,9 @@
 
 <br><br>
 
-<img src="https://img.shields.io/github/followers/https://github.com/guifCamposstyle=for-the-badge&color=00bfff&labelColor=0D1117" />
-<img src="https://img.shields.io/github/stars/https://github.com/guifCamposstyle=for-the-badge&color=00bfff&labelColor=0D1117" />
-<img src="https://komarev.com/ghpvc/?username=https://github.com/guifCampos&style=for-the-badge&color=00bfff" />
+<img src="https://img.shields.io/github/followers/guifCampos?style=for-the-badge&color=00bfff&labelColor=0D1117" />
+<img src="https://img.shields.io/github/stars/guifCampos?style=for-the-badge&color=00bfff&labelColor=0D1117" />
+<img src="https://komarev.com/ghpvc/?username=guifCampos&style=for-the-badge&color=00bfff" />
 
 </div>
 
@@ -32,7 +32,7 @@ Currently focused on evolving as a developer by building practical projects, stu
 
 | Project              | Description                                                                     | Stack                            |
 | -------------------- | ------------------------------------------------------------------------------- | -------------------------------- |
-| 🚀 Project One       | Mobile application with authentication, API integration and dashboard system | `React Native` `JavaScript` `Node.js` `FireBase` |
+| 🚀 Project One       | Mobile application with authentication, API integration and dashboard system | `React Native` `JavaScript` `Node.js` `Firebase` |
 
 </div>
 
@@ -72,9 +72,9 @@ Currently focused on evolving as a developer by building practical projects, stu
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=guifCampos&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF" />
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=guifCampos&show_icons=true&theme=tokyonight" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guifCampos&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=FFFFFF" />
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=guifCampos&layout=compact&theme=tokyonight" />
 
 </div>
 
@@ -146,7 +146,7 @@ Data Structures & Algorithms
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:contact.guifercam@gmail.com.com">
+<a href="mailto:contact.guifercam@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -160,6 +160,6 @@ Data Structures & Algorithms
 
 <div align="center">
 
-### ⚡ "First, solve the problem. Then, writet" alt="profile views" />
+### ⚡ "First, solve the problem. Then, write the code." />
 
 </div>
