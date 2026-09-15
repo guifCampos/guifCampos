@@ -1,165 +1,312 @@
-# Hi, I'm Guilherme
+## Building in public
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Computer+Science+Student;Backend+Developer;Python+%7C+Automation;" alt="Typing SVG" />
+# Guilherme Campos
 
-<br><br>
+> Software Developer in formation | Python & JavaScript
 
-<img src="https://img.shields.io/github/followers/guifCampos?style=for-the-badge&color=00bfff&labelColor=0D1117" />
-<img src="https://img.shields.io/github/stars/guifCampos?style=for-the-badge&color=00bfff&labelColor=0D1117" />
-<img src="https://komarev.com/ghpvc/?username=guifCampos&style=for-the-badge&color=00bfff" />
-
-</div>
-
----
-
-# 🚀 About Me
-
-<div align="justify">
-
-Passionate about technology, software engineering and solving real-world problems through code.
-
-Currently focused on evolving as a developer by building practical projects, studying scalable architectures and deepening knowledge in backend development, AI and cloud computing.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=guifcampos&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127144065%3Fu%3D65ff7db2c62cccecbba8119c2f1be788bc399b7a%26v%3D4" alt="guifcampos hero visual" />
+</p>
 
 </div>
 
----
+## The point of view
 
-# ⚡ Featured Projects
+> Building useful things, learning continuously, and turning knowledge into practice.
 
-<div align="center">
+I'm a Computer Science student interested in **software development**, currently building my experience across backend, frontend and mobile development.
 
-| Project              | Description                                                                     | Stack                            |
-| -------------------- | ------------------------------------------------------------------------------- | -------------------------------- |
-| 🚀 Project One       | Mobile application with authentication, API integration and dashboard system | `React Native` `JavaScript` `Node.js` `Firebase` |
+My main languages are **Python and JavaScript**, while I explore technologies such as React, React Native, Node.js, Django, databases and data-related libraries.
 
-</div>
+I'm focused on developing strong fundamentals, writing organized code, understanding how different parts of an application work together, and gradually moving toward more robust software projects.
 
 ---
 
-# 🧠 Tech Stack
+## What I’m building
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=guifcampos&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127144065%3Fu%3D65ff7db2c62cccecbba8119c2f1be788bc399b7a%26v%3D4" alt="guifcampos highlights visual" />
+</p>
 
-## 💻 Languages
+Currently, my projects are focused on **learning by building**.
 
-<img src="https://skillicons.dev/icons?i=python,js" />
+I'm developing projects with Python and JavaScript while expanding my knowledge of web, mobile and backend development.
 
-<br><br>
+Some of my current areas of study include:
 
-## ⚙️ Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,django,postgres,mongodb" />
-
-<br><br>
-
-## 🌐 Frontend
-
-<img src="https://skillicons.dev/icons?i=react,html,css" />
-
-<br><br>
-
-## ☁️ DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-
-</div>
+* 🐍 Python and application development
+* 🌐 JavaScript and web development
+* ⚛️ React and React Native
+* 🔧 Node.js, Django and Flask
+* 🗄️ SQL and PostgreSQL
+* 📊 Pandas and NumPy
+* ☕ Java as a next step toward more robust backend applications
+* 🏗️ Software architecture and code organization
 
 ---
 
-# 📊 GitHub Analytics
+## 🛠️ Tech stack
 
-<div align="center">
+### Languages
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=guifCampos&show_icons=true&theme=tokyonight" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+</p>
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=guifCampos&layout=compact&theme=tokyonight" />
+### Web & Backend
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,django" />
+</p>
 
----
+### Databases & Data
 
-# 📈 Contribution Graph
+<p>
+  <img src="https://skillicons.dev/icons?i=postgresql" />
+</p>
 
-<div align="center">
+**Also working with:** SQL · Pandas · NumPy
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=guifCampos&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF" />
+### Tools
 
-</div>
-
----
-
-# 🎯 Current Goals
-
-```python
-class Developer:
-    def __init__(self):
-        self.goals = [
-            "Become a better Software Engineer",
-            "Get into Big Tech",
-            "Build scalable systems",
-            "Master backend development",
-            "Contribute to impactful projects"
-        ]
-
-    def mentality(self):
-        return "Consistency beats motivation."
-```
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma" />
+</p>
 
 ---
 
-# 🌌 Beyond Code
+## Products and proof
 
-<div align="center">
+<table>
+<tr>
+<td width="32%">
 
-| 🎵 Music           | 🧠 Psychology    | 🥊 Training  | 🎮 Games          |
-| ------------------ | ---------------- | ------------ | ----------------- |
-| Rock • Lo-fi • Rap | Self-development | Gym & Boxing | Competitive Games |
+<b><a href="https://github.com/guifCampos/guifCampos">guifCampos</a></b>
 
-</div>
+</td>
+<td>
+
+Personal GitHub repository and profile.
+
+<br>
+
+<sub>GitHub · Open Source</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="32%">
+
+<b><a href="https://github.com/guifCampos/ProjetoAvaliativo_Python">ProjetoAvaliativo_Python</a></b>
+
+</td>
+<td>
+
+Python project developed as part of my programming practice and academic development.
+
+<br>
+
+<sub>Python</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="32%">
+
+<b><a href="https://github.com/guifCampos/PraticandoPython">PraticandoPython</a></b>
+
+</td>
+<td>
+
+Repository dedicated to practicing and consolidating Python fundamentals.
+
+<br>
+
+<sub>Python · Learning</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="32%">
+
+<b><a href="https://github.com/guifCampos/AnaliseDeDadosVetProds">AnaliseDeDadosVetProds</a></b>
+
+</td>
+<td>
+
+Project focused on data analysis using Python and related tools.
+
+<br>
+
+<sub>Python · Data Analysis</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 📚 Current Focus
+## 🚀 Featured project
 
-<div align="center">
+### 📱 Sports School Management App
 
-```txt
-Backend Engineering
-Software Architecture
-Artificial Intelligence
-Cloud Computing
-System Design
-Data Structures & Algorithms
-```
+Application under development for a futsal school, created to improve the management of student attendance and monthly payments.
 
-</div>
+**Technologies:**
+
+`React Native` · `JavaScript` · `Node.js` · `Figma`
+
+**Main goals:**
+
+* Automate student attendance records;
+* Assist with monthly payment management;
+* Reduce manual processes and individual message-based communication;
+* Provide an intuitive interface for teachers and assistants;
+* Connect technology with a real-world sports management problem.
+
+> Project currently in development.
 
 ---
 
-# 🤝 Connect With Me
+## 📚 Currently learning
 
-<div align="center">
+<table>
+<tr>
+<td align="center" width="25%">
 
-<a href="https://linkedin.com/in/guilherme-campos-27743b2ba/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+🐍
+
+<br>
+
+<b>Python</b>
+
+<br>
+
+<sub>Applications · Django · Flask</sub>
+
+</td>
+
+<td align="center" width="25%">
+
+⚛️
+
+<br>
+
+<b>JavaScript</b>
+
+<br>
+
+<sub>React · Node.js</sub>
+
+</td>
+
+<td align="center" width="25%">
+
+🗄️
+
+<br>
+
+<b>Databases</b>
+
+<br>
+
+<sub>SQL · PostgreSQL</sub>
+
+</td>
+
+<td align="center" width="25%">
+
+☕
+
+<br>
+
+<b>Java</b>
+
+<br>
+
+<sub>Next learning step</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 About me
+
+🎓 **Computer Science student** at Universidade Estácio de Sá, with expected graduation in December 2026.
+
+💻 Interested in **software development** and currently expanding my experience across backend, frontend and mobile development.
+
+🐍 **Python** and **JavaScript** are currently my main languages.
+
+🌎 **Advanced English**.
+
+🚀 Looking for opportunities where I can contribute, learn from experienced developers and grow through real-world software development.
+
+---
+
+## Momentum
+
+<table>
+<tr>
+<td align="center">
+
+<b>6</b>
+
+<br>
+
+<sub>public repos</sub>
+
+</td>
+
+<td align="center">
+
+<b>113</b>
+
+<br>
+
+<sub>contributions</sub>
+
+</td>
+
+<td align="center">
+
+<b>2026</b>
+
+<br>
+
+<sub>graduation</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Start a conversation
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=guifcampos&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127144065%3Fu%3D65ff7db2c62cccecbba8119c2f1be788bc399b7a%26v%3D4" alt="guifcampos social visual" />
+</p>
+
+<p align="center">
+
+<a href="https://github.com/guifcampos">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="mailto:contact.guifercam@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://linkedin.com/in/guilherme-campos-27743b2ba">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
-<a href="https://github.com/guifCampos">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+</p>
 
-</div>
-
----
-
-<div align="center">
-
-### ⚡ "First, solve the problem. Then, write the code." />
-
-</div>
+<p align="center">
+  <sub>Building, learning and improving — one project at a time.</sub>
+</p>
